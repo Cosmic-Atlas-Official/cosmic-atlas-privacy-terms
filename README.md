@@ -1,0 +1,1 @@
+# cosmic-atlas-privacy-terms
