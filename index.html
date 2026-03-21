@@ -1,246 +1,852 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cosmic Atlas - Terms & Privacy Policy</title>
-    <style>
-        body { font-family: Arial, sans-serif; background-color: #0f172a; color: #cbd5e1; line-height: 1.6; padding: 20px; max-width: 800px; margin: 0 auto; }
-        h1 { color: #f8fafc; text-align: center; border-bottom: 2px solid #334155; padding-bottom: 15px; margin-bottom: 30px; }
-        h2 { color: #f8fafc; border-bottom: 1px solid #334155; padding-bottom: 5px; margin-top: 40px; }
-        h3 { color: #f8fafc; margin-top: 25px; font-size: 1.1em; }
-        strong.text-white { color: #ffffff; }
-        strong.text-emerald-400 { color: #34d399; }
-        strong.text-violet-300 { color: #c4b5fd; }
-        strong.text-amber-400 { color: #fbbf24; }
-        strong.text-red-300 { color: #fca5a5; }
-        ul { padding-left: 20px; margin-top: 10px; }
-        li { margin-bottom: 10px; }
-        a { color: #34d399; text-decoration: none; font-weight: bold; }
-        a:hover { text-decoration: underline; }
-        .legal-links { background: #1e293b; padding: 20px; border-radius: 8px; margin-top: 40px; border-left: 4px solid #34d399; }
-        .footer { margin-top: 60px; font-size: 0.9em; text-align: center; color: #64748b; border-top: 1px solid #334155; padding-top: 20px; }
-        .icon-box { background: #1e293b; padding: 15px; border-radius: 8px; margin-bottom: 10px; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cosmic Atlas — Legal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080818;
+      --surface: #0f0f2a;
+      --surface2: #13132e;
+      --border: rgba(255,255,255,0.07);
+      --text: #c8cfe0;
+      --text-dim: #6b7280;
+      --text-bright: #ffffff;
+      --green: #34d399;
+      --green-dim: rgba(52,211,153,0.15);
+      --green-border: rgba(52,211,153,0.25);
+      --violet: #a78bfa;
+      --violet-dim: rgba(167,139,250,0.1);
+      --violet-border: rgba(167,139,250,0.2);
+      --red: #f87171;
+      --red-dim: rgba(248,113,113,0.1);
+      --red-border: rgba(248,113,113,0.2);
+      --num: #34d399;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    /* Stars background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 10% 15%, rgba(255,255,255,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 25% 60%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 40% 30%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 55% 80%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 70% 20%, rgba(255,255,255,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 85% 55%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 92% 75%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 5% 90%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 60% 45%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 78% 88%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 33% 10%, rgba(255,255,255,0.6) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 67% 65%, rgba(255,255,255,0.5) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .wrapper {
+      position: relative;
+      z-index: 1;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 20px 80px;
+    }
+
+    /* Header */
+    .site-header {
+      text-align: center;
+      padding: 60px 0 40px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 40px;
+    }
+
+    .logo-mark {
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+
+    .site-header h1 {
+      font-size: clamp(26px, 5vw, 42px);
+      font-weight: 600;
+      color: var(--text-bright);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .site-header h1 span { color: var(--green); }
+
+    .site-header .meta {
+      margin-top: 12px;
+      font-size: 13px;
+      color: var(--text-dim);
+    }
+
+    /* Nav tabs */
+    .tab-nav {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 36px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 6px;
+    }
+
+    .tab-btn {
+      flex: 1;
+      padding: 10px 16px;
+      border: none;
+      background: transparent;
+      color: var(--text-dim);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .tab-btn.active {
+      background: var(--surface2);
+      color: var(--text-bright);
+      box-shadow: 0 0 0 1px var(--border);
+    }
+
+    .tab-btn:hover:not(.active) { color: var(--text); }
+
+    /* Tab panels */
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* Document card */
+    .doc-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+    }
+
+    /* Section */
+    section {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type { border-bottom: none; margin-bottom: 0; }
+
+    section h2 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text-bright);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2 .num {
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      color: var(--num);
+      min-width: 22px;
+    }
+
+    section p { font-size: 13px; color: var(--text); margin-bottom: 10px; }
+    section p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+
+    ul li {
+      font-size: 13px;
+      color: var(--text);
+      padding: 4px 0 4px 18px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    strong { color: var(--text-bright); font-weight: 600; }
+    .text-emerald-400 { color: var(--green); }
+    .text-violet-300 { color: #c4b5fd; }
+    .text-emerald-300 { color: #6ee7b7; }
+    .text-white { color: #fff; }
+    .text-red-300 { color: #fca5a5; }
+    .text-amber-400 { color: #fbbf24; }
+
+    /* Callout boxes */
+    .box {
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+
+    .box-green {
+      background: var(--green-dim);
+      border: 1px solid var(--green-border);
+    }
+
+    .box-violet {
+      background: var(--violet-dim);
+      border: 1px solid var(--violet-border);
+    }
+
+    .box-red {
+      background: var(--red-dim);
+      border: 1px solid var(--red-border);
+    }
+
+    .box-muted {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--border);
+    }
+
+    .box-title {
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .box-green .box-title { color: var(--green); }
+    .box-violet .box-title { color: var(--violet); }
+    .box-red .box-title { color: var(--red); }
+    .box-muted .box-title { color: var(--text-bright); }
+
+    /* Inline subsection title */
+    .sub-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-bright);
+      margin-bottom: 6px;
+    }
+
+    /* Links */
+    a {
+      color: var(--violet);
+      text-decoration: none;
+    }
+
+    a:hover { text-decoration: underline; color: #c4b5fd; }
+
+    .link-green { color: var(--green) !important; }
+    .link-green:hover { color: #6ee7b7 !important; }
+
+    .ext-icon {
+      display: inline-block;
+      margin-left: 3px;
+      vertical-align: middle;
+      opacity: 0.7;
+    }
+
+    /* Footer */
+    .doc-footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .doc-footer p { font-size: 11px; color: var(--text-dim); margin-bottom: 4px; }
+
+    /* Site footer */
+    .site-footer {
+      text-align: center;
+      padding: 40px 0 20px;
+      color: var(--text-dim);
+      font-size: 12px;
+    }
+
+    .site-footer a { color: var(--text-dim); }
+
+    /* Back to top */
+    .back-top {
+      display: inline-block;
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--text-dim);
+      cursor: pointer;
+      font-family: 'Space Mono', monospace;
+      letter-spacing: 0.05em;
+    }
+
+    .back-top:hover { color: var(--text); }
+
+    @media (max-width: 600px) {
+      .doc-card { padding: 20px 16px; }
+      .tab-btn { font-size: 13px; padding: 9px 10px; }
+    }
+  </style>
 </head>
 <body>
+<div class="wrapper">
 
-    <h1>Terms & Conditions</h1>
-    <p style="text-align: center; color: #94a3b8;">Last updated: February 22, 2026</p>
+  <!-- Header -->
+  <header class="site-header">
+    <p class="logo-mark">✦ Cosmic Atlas</p>
+    <h1>Legal <span>Documents</span></h1>
+    <p class="meta">Last updated: February 22, 2026 &nbsp;·&nbsp; Developer: Făgăteanu Iustin-Gabriel &nbsp;·&nbsp; Romania</p>
+  </header>
 
-    <h2>1. Acceptance of Terms & Developer Info</h2>
-    <p>By accessing or using Cosmic Atlas (the "App"), you agree to be bound by these Terms and Conditions. The App is developed, owned, and operated by Făgăteanu Iustin-Gabriel, an independent developer based in Romania. If you do not agree to these terms, please do not use the App.</p>
+  <!-- Tab navigation -->
+  <div class="tab-nav" role="tablist">
+    <button class="tab-btn active" onclick="switchTab('terms', this)" role="tab">Terms &amp; Conditions</button>
+    <button class="tab-btn" onclick="switchTab('privacy', this)" role="tab">Privacy Policy</button>
+  </div>
 
-    <h2>2. About Cosmic Atlas</h2>
-    <p>Cosmic Atlas is an astronomy observation planning application available for Android devices. The App helps users discover, plan, and photograph celestial objects by providing real-time visibility data, weather forecasts, and observation planning tools.</p>
-    <ul>
-        <li><strong class="text-white">Platform:</strong> The App is currently available exclusively on Android via Google Play.</li>
-        <li><strong class="text-white">Age Requirement:</strong> You must be at least 16 years old to use this App and create an account, in compliance with European GDPR regulations. If you are under 16, you must have explicit parental consent.</li>
-    </ul>
+  <!-- ═══════════════════════════════════════════════════════
+       TAB 1 — TERMS & CONDITIONS
+  ════════════════════════════════════════════════════════ -->
+  <div id="tab-terms" class="tab-panel active">
+    <div class="doc-card">
 
-    <h2>3. Free vs Pro Subscription</h2>
-    <p><strong>🎉 New User Bonus:</strong> All new accounts receive <strong class="text-white">7 days of Pro access for free</strong> upon email verification. This trial can be activated <strong class="text-white">only once</strong> per account and <strong class="text-white">does not require a credit card</strong> — it is activated directly from the app. After the trial period ends, your account will automatically revert to the Free version. You'll receive an email notification 24 hours before your trial expires.</p>
-    <p>Cosmic Atlas offers both a <strong class="text-white">Free version</strong> and a <strong class="text-emerald-400">Pro subscription</strong>:</p>
-    
-    <h3>FREE VERSION includes:</h3>
-    <ul>
-        <li>2-night weather forecast with sky clarity rating (1-5)</li>
-        <li>Up to 10 objects per catalog in Atlas Mode</li>
-        <li>Unlimited objects in Explorer Mode</li>
-        <li>Basic location settings</li>
-        <li>Bug reports and feedback submission</li>
-        <li>Photo contributions to the community gallery</li>
-    </ul>
+      <!-- S1 -->
+      <section>
+        <h2><span class="num">1.</span> Acceptance of Terms &amp; Developer Info</h2>
+        <p>By accessing or using Cosmic Atlas (the "App"), you agree to be bound by these Terms and Conditions. The App is developed, owned, and operated by <strong>Făgăteanu Iustin-Gabriel</strong>, an independent developer based in Romania. If you do not agree to these terms, please do not use the App.</p>
+      </section>
 
-    <h3>PRO SUBSCRIPTION adds:</h3>
-    <ul>
-        <li><strong class="text-white">Moon Widget:</strong> Lunar phase calendar with rise/set times and altitude tracking</li>
-        <li><strong class="text-white">5-night weather forecast</strong> (extended from 2 nights in Free)</li>
-        <li><strong class="text-white">Observation Plans:</strong> Create custom observing sessions with automatic reminders (telescope cool-down alerts, session start/end times, target switching notifications)</li>
-        <li><strong class="text-white">Full Atlas Mode:</strong> All visible objects organized into League 1 (altitude > 30°) and League 2 (altitude 20-30°)</li>
-        <li><strong class="text-white">Advanced Settings:</strong> Save multiple locations, attach equipment profiles to locations, aperture-based observation planning, FOV-based sorting and mosaic recommendations</li>
-        <li><strong class="text-white">Smart Filtering:</strong> View only objects that fit within 2.2× your FOV, filter by aperture (coming soon)</li>
-        <li><strong class="text-white">Time-based Sorting:</strong> Objects ordered by optimal viewing time throughout the night</li>
-        <li><strong class="text-white">Advanced Notifications:</strong> Smart Observing Assistant (hourly condition alerts with moon pause option), Perfect Night Alerts (5/5 seeing + 0% clouds), Observation Plan reminders, Meteor shower alerts, ISS flyover notifications</li>
-    </ul>
-    
-    <p><strong class="text-white">Payment:</strong> Pro subscriptions are processed through Google Play (monthly or annual plans). Subscriptions automatically renew unless canceled before the renewal date through your Google Play account settings.</p>
-    <p><strong>❌ Cancellation Policy:</strong> To cancel your Pro subscription, you must do so <strong class="text-white">exclusively through Google Play</strong> (Google Play → Subscriptions → Cosmic Atlas → Cancel). Cancellation is not possible from within the App itself. Deleting your account does not automatically cancel your subscription — please cancel through Google Play first to avoid further charges.</p>
-    <p><strong>🔥 Early Bird Pricing:</strong> The first <strong class="text-white">500 users</strong> who purchase Pro will lock in special Early Bird pricing: <strong class="text-white">€0.99/month</strong> or <strong class="text-white">€9.99/year</strong> — <strong class="text-emerald-400">FOREVER</strong>. After 500 users, regular pricing applies (€1.99/month or €19.99/year). Your locked-in price will never increase, even if we raise prices for new users in the future.</p>
+      <!-- S2 -->
+      <section>
+        <h2><span class="num">2.</span> About Cosmic Atlas</h2>
+        <p>Cosmic Atlas is an astronomy observation planning application available for Android devices. The App helps users discover, plan, and photograph celestial objects by providing real-time visibility data, weather forecasts, and observation planning tools.</p>
+        <p><strong>Platform:</strong> The App is currently available exclusively on Android via Google Play.</p>
+        <p><strong>Age Requirement:</strong> You must be at least 16 years old to create an account and use the free version (per GDPR regulations). To purchase a Pro Subscription, you must be at least 18 years old (or the age of legal majority in your country) to enter into a financial contract, or have the permission and involvement of a parent/guardian.</p>
+      </section>
 
-    <h2>4. Account & Data Collection</h2>
-    <p>To use certain features, you may create an account. We collect and process the following data:</p>
-    
-    <h3>Data Stored on Our Servers:</h3>
-    <ul>
-        <li><strong>Email address</strong> (required for account creation, login, and communication)</li>
-        <li><strong>Password</strong> (securely hashed and never stored in plain text)</li>
-        <li><strong>Display name and username</strong> (Display name is optional. A unique <strong>Username</strong> is strictly required to contribute photos and will be visible on the public leaderboard. To prevent abuse, Username changes are limited to once every 14 days)</li>
-        <li><strong>Phone number</strong> (optional, stored securely)</li>
-        <li><strong>Profile picture</strong> (optional, uploaded and stored on our servers)</li>
-        <li><strong>Authentication provider</strong> ('email' or 'google' if using Google Sign-In)</li>
-        <li><strong>Pro subscription status</strong> (subscription type and expiration date)</li>
-        <li><strong>Photo contributions</strong> (uploaded images, associated object names/IDs, approval status)</li>
-        <li><strong>Notification preferences & Device Tokens</strong> (Push notification settings and Firebase Cloud Messaging tokens to deliver alerts)</li>
-        <li><strong>Location Data (Pro Users):</strong> Your active and saved location coordinates are stored on our servers to enable background weather tracking and ISS flyover predictions, even when the app is closed.</li>
-    </ul>
+      <!-- S3 -->
+      <section>
+        <h2><span class="num">3.</span> Free vs Pro Subscription</h2>
 
-    <h3>Data Stored Locally on Your Device:</h3>
-    <ul>
-        <li><strong>Location coordinates</strong> (cached locally for offline astronomical calculations, but also synced to the cloud for Pro notification features)</li>
-        <li><strong>Equipment profiles</strong> (telescope aperture, field of view settings)</li>
-        <li><strong>Favorite objects</strong> (your personal list of celestial objects)</li>
-        <li><strong>Hidden objects</strong> (objects you've chosen to hide from the atlas)</li>
-        <li><strong>Authentication token</strong> (for maintaining your logged-in session)</li>
-    </ul>
+        <div class="box box-green">
+          <p class="box-title">🎉 New User Bonus</p>
+          <p>All new accounts are eligible for <strong>7 days of free Pro access</strong>. This trial can be manually activated <strong>only once</strong> per account and <strong>does not require a credit card</strong> — it is activated directly from within the app. After the trial period ends, your account will automatically revert to the Free version. You'll receive an email notification 24 hours before your trial expires.</p>
+        </div>
 
-    <h3>Third-Party Services:</h3>
-    <ul>
-        <li><strong>Google Cloud Platform:</strong> Used to securely host our backend infrastructure and database, where your user data and photo contributions are stored.</li>
-        <li><strong>Google Sign-In & Google Play:</strong> Used for authentication and subscription payments. We do not store credit card information.</li>
-        <li><strong>Open-Meteo API:</strong> We send your location coordinates to retrieve weather forecasts. This data is processed in real-time and not permanently stored by them.</li>
-        <li><strong>Firebase Cloud Messaging (Google):</strong> Used strictly for delivering push notifications to your device.</li>
-        <li><strong>Formspree:</strong> Used to securely process and forward your messages when you contact us through the in-app Support Center.</li>
-    </ul>
-    <p>We do NOT collect: browsing history, device identifiers beyond what's necessary for notifications, analytics/tracking data, or any data from third-party apps on your device.</p>
+        <p style="margin-top:14px;">Cosmic Atlas offers both a <strong>Free version</strong> and a <strong style="color:var(--green)">Pro subscription</strong>:</p>
 
-    <h2>5. Photo Contributions & Rights</h2>
-    <p>When you upload a photo to Cosmic Atlas:</p>
-    <ul>
-        <li>You certify that you are the <strong class="text-white">original author and copyright holder</strong> of the photo</li>
-        <li>You grant Cosmic Atlas a <strong class="text-white">non-exclusive, worldwide, royalty-free license</strong> to use, display, and reproduce your photo within the App for the purpose of associating it with the corresponding celestial object</li>
-        <li>Your photos will be displayed to all users viewing that specific object in the community gallery</li>
-        <li>All submitted photos undergo <strong class="text-white">manual admin review within 7 days</strong></li>
-        <li>We reserve the right to reject photos that do not meet quality standards (blurry, screenshots, AI-generated, inappropriate content, or objects covering less than ~80% of the frame)</li>
-    </ul>
+        <div class="box box-violet" style="margin-top:12px;">
+          <p class="box-title" style="color:var(--violet)">FREE VERSION includes:</p>
+          <ul>
+            <li>2-night weather forecast with sky clarity rating (1–5)</li>
+            <li>Up to 10 objects per catalog in Atlas Mode</li>
+            <li>Unlimited objects in Explorer Mode</li>
+            <li>Basic location settings</li>
+            <li>Bug reports and feedback submission</li>
+            <li>Photo contributions to the community gallery</li>
+            <li>Night Vision Mode (red interface to preserve dark adaptation)</li>
+          </ul>
+        </div>
 
-    <h3>📸 Photo Submission Limits:</h3>
-    <ul>
-        <li><strong class="text-white">File size:</strong> Maximum 10MB per photo to ensure fast loading times and efficient storage</li>
-        <li><strong class="text-white">Daily limit:</strong> Maximum <strong class="text-violet-300">5 photo uploads/day</strong> for Free users and <strong class="text-emerald-300">10 photo uploads/day</strong> for Pro users, to prevent spam</li>
-        <li><strong class="text-white">Global object limit:</strong> Each celestial object can have a maximum of 10 approved photos from all users combined</li>
-        <li><strong class="text-white">Personal object limit:</strong> Each user can contribute a maximum of 2 approved photos per celestial object</li>
-    </ul>
+        <div class="box box-green" style="margin-top:10px;">
+          <p class="box-title">PRO SUBSCRIPTION adds:</p>
+          <ul>
+            <li><strong>Moon Widget:</strong> Lunar phase calendar with rise/set times and altitude tracking</li>
+            <li><strong>5-night weather forecast</strong> (extended from 2 nights in Free)</li>
+            <li><strong>Observation Plans:</strong> Create custom observing sessions with automatic reminders (telescope cool-down alerts, session start/end times, target switching notifications)</li>
+            <li><strong>Full Atlas Mode:</strong> All visible objects organized into League 1 (altitude &gt; 30°) and League 2 (altitude 20–30°)</li>
+            <li><strong>Advanced Settings:</strong> Save multiple locations, attach equipment profiles to locations, aperture-based observation planning, FOV-based sorting and mosaic recommendations</li>
+            <li><strong>Smart Filtering:</strong> Set custom mosaic limits for your equipment (from 1× single-frame up to unlimited), and filter objects by telescope aperture</li>
+            <li><strong>Time-based Sorting:</strong> Objects ordered by optimal viewing time throughout the night</li>
+            <li><strong>Advanced Notifications:</strong> Smart Observing Assistant (clear window alerts with sunset forecast, live updates and hazard warnings), Perfect Night Alerts, Observation Plan reminders, Meteor shower alerts, ISS flyover notifications</li>
+            <li><strong>Photographed Objects:</strong> Personal astrophotography logbook — log imaging sessions, create object groups, hide photographed objects from the Atlas list, and analyze your portfolio. Generate and share beautiful session cards.</li>
+            <li><strong>Night Vision:</strong> Red interface to preserve dark adaptation during nighttime observing</li>
+            <li><strong>Favorite Objects:</strong> Mark objects so they always appear at the top of the Atlas Mode list</li>
+          </ul>
+        </div>
 
-    <h3>🔍 Object Status Icons (when searching):</h3>
-    <p>In the object search list, you'll see one of these three status indicators:</p>
-    <div class="icon-box">
-        <strong>📷 Camera Icon (Open for Contributions):</strong><br>
-        This object has existing approved photos but is still accepting contributions (fewer than 10 total). You can upload your own version!
-    </div>
-    <div class="icon-box">
-        <strong>⏳ Hourglass Icon (Review in Progress):</strong><br>
-        Appears in two cases: (1) This object has 10 photos pending admin review, OR (2) You already have 2 photos pending review for this specific object. You cannot upload until some are approved or rejected. Check back later!
-    </div>
-    <div class="icon-box">
-        <strong>🔒 Lock Icon (Upload Blocked):</strong><br>
-        Appears in two cases: (1) Object has 10 approved photos and is considered complete, OR (2) You've already contributed 2 approved photos to this specific object. Try contributing to a different object!
-    </div>
+        <p style="margin-top:14px;"><strong>Payment:</strong> Pro subscriptions are processed through Google Play (monthly or annual plans). Subscriptions automatically renew unless canceled before the renewal date through your Google Play account settings.</p>
 
-    <p><strong>🎉 Reward Program:</strong> When you contribute <strong class="text-emerald-400">10 unique photos of different objects that are approved</strong> by our admin team, you will receive <strong class="text-emerald-400">1 month of Pro subscription for free</strong>. If you reach this milestone multiple times, you can earn additional free months.</p>
-    <p><strong class="text-amber-400">⚠️ Important for Paid Subscribers:</strong> If you earn a free month while having an active paid subscription via Google Play, 30 days of Pro access will be successfully added to your account. However, <strong class="text-white">Google Play will still automatically charge you</strong> on your normal billing date because we cannot pause external billing. To use your earned free time instead of paying, you must manually cancel your subscription in your Google Play settings.</p>
+        <div class="box box-red" style="margin-top:10px;">
+          <p class="box-title" style="color:var(--red)">❌ Cancellation Policy</p>
+          <p>To cancel your Pro subscription, you must do so <strong>exclusively through Google Play</strong> (Google Play → Subscriptions → Cosmic Atlas → Cancel). Cancellation is not possible from within the App itself. Deleting your account does not automatically cancel your subscription — please cancel through Google Play first to avoid further charges.</p>
+        </div>
 
-    <h2>6. Social Media Recognition</h2>
-    <p>When you reach 10 approved unique photo contributions, we may feature your achievement on our official social media channels — TikTok (@cosmic__explorer) and Instagram (@cosmic_._explorer). This recognition includes:</p>
-    <ul>
-        <li>Your <strong class="text-white">username only</strong> (no email, phone number, or other personal information)</li>
-        <li>The photos you contributed</li>
-        <li>An announcement that you received 1 month of Pro for free</li>
-    </ul>
-    <p><strong>⚠️ Opt-Out Option:</strong> During the photo upload process, you can choose to <strong class="text-white">opt-out of social media recognition</strong> by unchecking the appropriate box. If you opt-out, we will still grant you the free Pro month reward, but your username and photos will NOT be posted on social media. If you do not opt-out, you consent to this limited use of your username and photos for promotional purposes.</p>
+        <div class="box box-green" style="margin-top:10px;">
+          <p class="box-title">🔥 Early Bird Pricing</p>
+          <p>The first <strong>500 users</strong> who purchase Pro will lock in special Early Bird pricing: <strong>€0.99/month</strong> or <strong>€9.99/year</strong> — <strong style="color:var(--green)">FOREVER</strong>. After 500 users, regular pricing applies (€1.99/month or €19.99/year). Your locked-in price will never increase, even if we raise prices for new users in the future.</p>
+        </div>
+      </section>
 
-    <h2>7. Hybrid Notification System</h2>
-    <p>Pro users have access to a hybrid notification architecture designed for reliability and battery efficiency:</p>
-    <ul>
-        <li><strong class="text-white">Offline/Local Alerts:</strong> Observation Plan reminders and Meteor Shower alerts are scheduled directly into your device's local system. They work 100% offline and do not require an internet connection.</li>
-        <li><strong class="text-white">Cloud Push Alerts:</strong> Smart Observing Assistant, Perfect Night, and ISS Flyover alerts rely on our cloud servers. Our servers continuously monitor the weather and satellite data for your saved locations and send Push Notifications (via Firebase Cloud Messaging) to your device.</li>
-    </ul>
-    <p>To deliver Cloud Push Alerts, your device securely shares an anonymous notification token (FCM Token) and your location coordinates with our backend. You can disable any alerts at any time in Settings.</p>
+      <!-- S4 -->
+      <section>
+        <h2><span class="num">4.</span> Account &amp; Data Collection</h2>
+        <p>To use certain features, you may create an account. We collect, process, and sync the following data:</p>
 
-    <h2>8. Content Guidelines</h2>
-    <p>When contributing photos or providing feedback, you must ensure:</p>
-    <ul>
-        <li>Photos are of <strong class="text-white">actual celestial objects</strong> (not screenshots, AI-generated images, or unrelated content)</li>
-        <li>Photos are clear, properly focused, and meet our quality standards</li>
-        <li>Photos do not contain offensive, harmful, or inappropriate content</li>
-        <li>Photos do not infringe on anyone else's copyright or intellectual property</li>
-        <li>Feedback submissions are constructive and do not contain spam, harassment, or malicious content</li>
-        <li>Repeated violations of these guidelines will result in a <strong class="text-white">temporary account suspension</strong>. The suspension duration increases automatically for repeat offenses (first offense: 7 or 30 days depending on severity; each repeat doubles the previous duration)</li>
-    </ul>
+        <div class="box box-muted" style="margin-top:12px;">
+          <p class="sub-title">Data Stored on Our Servers (Cloud Sync):</p>
+          <ul>
+            <li><strong>Account Details:</strong> Email address, authentication method, optional phone number/profile picture, and Pro subscription status.</li>
+            <li><strong>Public Profile:</strong> Display name and a unique Username (required for photo contributions, changeable once every 14 days).</li>
+            <li><strong>User Preferences:</strong> App language, list sorting settings, and notification toggle states (active/inactive).</li>
+            <li><strong>Astronomical Data (Pro):</strong> Locations, equipment profiles, favorite objects, and photographed objects &amp; custom groups.</li>
+            <li><strong>Cloud Notifications Data:</strong> Device Push Tokens (FCM) and your active location coordinates. Our servers need these to continuously monitor weather/satellite data in the background and deliver Push Alerts (Smart Observing Assistant, Perfect Night, and ISS flyovers).</li>
+            <li><strong>Photo Contributions:</strong> Your uploaded images and their approval status.</li>
+            <li><strong>Account Standing:</strong> Ban history (used strictly to restrict photo upload access when rules are violated).</li>
+          </ul>
+        </div>
 
-    <h2>9. Privacy & Data Security</h2>
-    <p>We take your privacy seriously:</p>
-    <ul>
-        <li>Your data will <strong class="text-white">never be sold to third parties</strong></li>
-        <li>We only use your data to provide and improve the App's features</li>
-        <li>Passwords are securely hashed using industry-standard encryption (bcrypt)</li>
-        <li>Email communications are limited to: account verification, password resets, contribution status updates, and Pro subscription confirmations</li>
-        <li>Your active and saved location coordinates are synced to our servers strictly to provide background weather and astronomical calculations for notifications. We do not track your real-time movements or share this data with advertisers.</li>
-    </ul>
-    <p><strong class="text-white">GDPR Rights (for EU users):</strong> You have the right to access, correct, or delete your personal data at any time. You can export your data or request permanent deletion through Settings → Profile → Delete Account.</p>
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Data Stored Locally on Your Device:</p>
+          <ul>
+            <li><strong>Local Cache:</strong> All your settings, locations, equipment, favorites, photographed objects, language, and ban history are also cached locally so the app can function smoothly even without an internet connection.</li>
+            <li><strong>Observation Plans &amp; Offline Notifications:</strong> Observation plans, session reminders, and Meteor shower alerts are saved, calculated, and scheduled entirely by your phone's local system, completely offline.</li>
+            <li><strong>Authentication token:</strong> Securely stored to maintain your logged-in session.</li>
+          </ul>
+        </div>
 
-    <h2>10. Limitation of Liability</h2>
-    <p>Cosmic Atlas is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of any kind, express or implied. We are not responsible for:</p>
-    <ul>
-        <li>Inaccuracies in astronomical data, visibility predictions, or weather forecasts (data is sourced from third-party APIs and custom databases)</li>
-        <li><strong class="text-white">Changes or loss of data related to Custom Catalogs (Explorer Mode)</strong>, which are actively in development. Object IDs, ordering, and availability of targets may change at any time without prior notice.</li>
-        <li>Missed observations due to incorrect alerts or notification failures</li>
-        <li>Loss of data due to device issues, network problems, or server downtime</li>
-        <li>Damage to equipment or personal injury resulting from use of the App's recommendations</li>
-        <li>Third-party service failures (Google Sign-In, Google Play payments, weather API, etc.)</li>
-        <li>Incomplete translations within the App, specifically regarding celestial object names and database catalogs, which currently remain in English across all language selections.</li>
-    </ul>
-    <p>Always verify observing conditions independently and use your own judgment when planning observations. The App is a tool to assist planning, not a guarantee of perfect conditions.</p>
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Third-Party Services:</p>
+          <ul>
+            <li><strong>Google Cloud Platform:</strong> Used to securely host our backend infrastructure and database, where your user data and photo contributions are stored.</li>
+            <li><strong>Google Sign-In &amp; Google Play:</strong> Used for authentication and subscription payments. We do not store credit card information.</li>
+            <li><strong>Open-Meteo API:</strong> We send your location coordinates to retrieve weather forecasts. This data is processed in real-time and not permanently stored by them.</li>
+            <li><strong>Firebase Cloud Messaging (Google):</strong> Used strictly for delivering push notifications to your device.</li>
+            <li><strong>Formspree:</strong> Used to securely process and forward your messages when you contact us through the in-app Support Center.</li>
+            <li><strong>Map Provider (CARTO):</strong> Used to provide the interactive base map for location selection. When you use the map, your device connects to their servers to download the map interface, which temporarily exposes your IP address. They do not track your personal identity.</li>
+          </ul>
+        </div>
 
-    <h2>11. Account Termination & Data Deletion</h2>
-    <p>You may delete your account at any time through Settings → Profile → Delete Account. Upon deletion:</p>
-    <ul>
-        <li>Your personal data (password, display name, profile picture, phone number, settings) will be <strong class="text-white">permanently cleared</strong></li>
-        <li>A cryptographically hashed version of your email may be temporarily retained securely in our system solely to prevent immediate re-registration abuse.</li>
-        <li>Your <strong class="text-white">7-day free trial cannot be reactivated</strong> after account deletion — the trial status is tied to your email address</li>
-        <li>Your contributed photos will <strong class="text-white">remain in the App's database</strong> to preserve the community gallery. However, they will be anonymized and disconnected from your personal data. If you re-register, past contributions cannot be linked back to your new account.</li>
-        <li>Any <strong class="text-white">previous suspensions</strong> linked to your account are also retained and will apply if you re-register with the same email</li>
-        <li>Active Pro subscriptions must be <strong class="text-white">canceled separately through Google Play</strong> (deleting your account does not automatically cancel billing)</li>
-    </ul>
-    
-    <h3>🔴 Photo Upload Restriction Policy:</h3>
-    <p>We reserve the right to temporarily restrict photo upload access for accounts that violate these Terms. During an active restriction, you can continue to use all other features of the App normally. You will be notified of the reason and duration via email.</p>
-    <ul>
-        <li><strong class="text-white">Low quality or non-compliant photos</strong> (repeated submissions that fail quality review): <strong class="text-red-300">7-day upload restriction</strong>, fixed duration regardless of repeat offenses</li>
-        <li><strong class="text-white">Inappropriate or non-astrophotographic content</strong> (screenshots, AI-generated, or unrelated photos): <strong class="text-red-300">30-day upload restriction</strong> for the first offense, doubled automatically for each subsequent offense</li>
-    </ul>
-    <p>If you believe your restriction was issued in error, you can reach us through the <strong class="text-white">Support Center → Account Issue</strong> at any time. No login required — simply provide the email address associated with your account.</p>
+        <p style="margin-top:12px;"><strong>We do NOT collect:</strong> browsing history, device identifiers beyond what's necessary for notifications, analytics/tracking data, or any data from third-party apps on your device.</p>
 
-    <h2>12. Changes to These Terms</h2>
-    <p>We may update these Terms and Conditions from time to time to reflect new features, legal requirements, or service improvements. We will notify you of significant changes via email or in-app notification. Continued use of the App after changes are posted constitutes your acceptance of the updated Terms.</p>
+        <div class="box box-muted" style="margin-top:12px;">
+          <p class="sub-title">Linking a Google Account to an Email Account</p>
+          <p>If you created your account using an email and password, you may optionally link a Google account to it at any time from your profile settings. Once linked, you can sign in using either your email/password or Google Sign-In. You may unlink it at any time — this will restore email/password as the only sign-in method. Linking does not merge separate accounts; it only adds Google as an additional authentication method to your existing account.</p>
+        </div>
+      </section>
 
-    <h2>13. Contact, Bug Reports & Feedback</h2>
-    <p>If you have questions about these Terms, need technical support, or want to report bugs and suggest features, please contact us through the <strong class="text-white">Support Center</strong> section located in Settings (or Profile for Guests). You can also reach us directly via email at <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a>.</p>
-    
-    <h3>🎁 Bug Hunter Reward Program:</h3>
-    <p>Users who consistently submit highly useful bug reports, accurate data corrections, or valuable feature suggestions may be rewarded with a <strong class="text-white">Free Pro Subscription</strong>. These rewards are granted entirely at the discretion of the admin team.</p>
-    <ul>
-        <li><strong class="text-white">Requirement for Replies & Rewards:</strong> To be eligible for the Pro reward or to receive a response from our team, you <strong class="text-white">must be logged into your account</strong> when submitting the form. This allows us to securely capture your registered email address and contact you.</li>
-        <li><strong class="text-white">Account Issues:</strong> For any account-related problems (e.g., login issues, missing Pro status), please ensure your message includes the <strong class="text-white">email address associated with your Cosmic Atlas account</strong>, as well as a valid contact email where we can reach you.</li>
-    </ul>
-    <p>We aim to review and respond to inquiries within 7 business days.</p>
-
-    <h2>14. Governing Law & Jurisdiction</h2>
-    <p>These Terms and Conditions shall be governed by and construed in accordance with the laws of Romania. Any disputes arising out of or relating to these Terms or the App shall be subject to the exclusive jurisdiction of the competent courts in Romania.</p>
-
-    <div class="legal-links">
-        <h2>15. Consumer Protection (ANPC & ODR)</h2>
-        <p>If you are a consumer residing in the European Union, you have specific legal rights regarding dispute resolution.</p>
+      <!-- S5 -->
+      <section>
+        <h2><span class="num">5.</span> Photo Contributions &amp; Rights</h2>
+        <p>When you upload a photo to Cosmic Atlas:</p>
         <ul>
-            <li>European Online Dispute Resolution (ODR) platform: <br><a href="https://ec.europa.eu/consumers/odr" target="_blank">ec.europa.eu/consumers/odr</a></li>
-            <li>For users in Romania - National Authority for Consumer Protection (ANPC): <br><a href="https://anpc.ro/" target="_blank">www.anpc.ro</a></li>
+          <li>You certify that you are the <strong>original author and copyright holder</strong> of the photo</li>
+          <li>You grant Cosmic Atlas a <strong>non-exclusive, worldwide, royalty-free license</strong> to use, display, and reproduce your photo within the App for the purpose of associating it with the corresponding celestial object</li>
+          <li>Your photos will be displayed to all users viewing that specific object in the community gallery</li>
+          <li>All submitted photos undergo <strong>manual admin review within 7 days</strong></li>
+          <li>We reserve the right to reject photos that do not meet quality standards (blurry, screenshots, AI-generated, inappropriate content, or objects covering less than ~80% of the frame)</li>
         </ul>
-    </div>
 
-    <div class="footer">
-        <p>© 2026 Cosmic Atlas. All rights reserved.</p>
+        <div class="box box-muted" style="margin-top:12px;">
+          <p class="sub-title">📸 Photo Submission Limits:</p>
+          <ul>
+            <li><strong>File size:</strong> Maximum 10MB per photo to ensure fast loading times and efficient storage</li>
+            <li><strong>Daily limit:</strong> Maximum <strong style="color:#c4b5fd">5 photo uploads/day</strong> for Free users and <strong style="color:#6ee7b7">10 photo uploads/day</strong> for Pro users, to prevent spam</li>
+            <li><strong>Global object limit:</strong> Each celestial object can have a maximum of 10 approved photos from all users combined</li>
+            <li><strong>Personal object limit:</strong> Each user can contribute a maximum of 2 approved photos per celestial object</li>
+          </ul>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">🔍 Object Status Icons (when searching):</p>
+          <p>In the object search list, you'll see one of these three status indicators:</p>
+          <ul style="margin-top:8px;">
+            <li><strong>Camera Icon (Open for Contributions):</strong> This object has existing approved photos but is still accepting contributions (fewer than 10 total). You can upload your own version!</li>
+            <li><strong>Hourglass Icon (Review in Progress):</strong> Appears in two cases: (1) This object has 10 photos pending admin review, OR (2) You already have 2 photos pending review for this specific object. You cannot upload until some are approved or rejected.</li>
+            <li><strong>Lock Icon (Upload Blocked):</strong> Appears in two cases: (1) Object has 10 approved photos and is considered complete, OR (2) You've already contributed 2 approved photos to this specific object. Try contributing to a different object!</li>
+          </ul>
+        </div>
+
+        <div class="box box-green" style="margin-top:10px;">
+          <p class="box-title">🎉 Reward Program</p>
+          <p>When you contribute <strong>10 unique photos of different objects that are approved</strong> by our admin team, you will receive <strong>1 month of Pro subscription for free</strong>. If you reach this milestone multiple times, you can earn additional free months.</p>
+        </div>
+
+        <div class="box box-red" style="margin-top:10px;">
+          <p class="box-title" style="color:#fbbf24">⚠️ Important for Paid Subscribers</p>
+          <p>If you earn a free month while having an active paid subscription via Google Play, 30 days of Pro access will be successfully added to your account. However, <strong>Google Play will still automatically charge you</strong> on your normal billing date because we cannot pause external billing. To use your earned free time instead of paying, you must manually cancel your subscription in your Google Play settings.</p>
+        </div>
+      </section>
+
+      <!-- S6 -->
+      <section>
+        <h2><span class="num">6.</span> Social Media Recognition</h2>
+        <p>When you reach 10 approved unique photo contributions, we may feature your achievement on our official social media channels — TikTok (@cosmic__explorer) and Instagram (@cosmic_._explorer). This recognition includes:</p>
+        <ul>
+          <li>Your <strong>username only</strong> (no email, phone number, or other personal information)</li>
+          <li>The photos you contributed</li>
+          <li>An announcement that you received 1 month of Pro for free</li>
+        </ul>
+
+        <div class="box box-red" style="margin-top:12px;">
+          <p class="box-title" style="color:#fbbf24">⚠️ Opt-Out Option</p>
+          <p>During the photo upload process, you can choose to <strong>opt-out of social media recognition</strong> by unchecking the appropriate box. If you opt-out, we will still grant you the free Pro month reward, but your username and photos will NOT be posted on social media. If you do not opt-out, you consent to this limited use of your username and photos for promotional purposes.</p>
+        </div>
+      </section>
+
+      <!-- S7 -->
+      <section>
+        <h2><span class="num">7.</span> Hybrid Notification System</h2>
+        <p>Pro users have access to a hybrid notification architecture designed for reliability and battery efficiency:</p>
+        <ul>
+          <li><strong>Offline/Local Alerts:</strong> Observation Plan reminders and Meteor Shower alerts are scheduled directly into your device's local system. They work 100% offline and do not require an internet connection.</li>
+          <li><strong>Cloud Push Alerts:</strong> Smart Observing Assistant, Perfect Night, and ISS Flyover alerts rely on our cloud servers. Our servers continuously monitor the weather and satellite data for your saved locations and send Push Notifications (via Firebase Cloud Messaging) to your device.</li>
+        </ul>
+        <p style="margin-top:10px;">To deliver Cloud Push Alerts, your device securely shares an anonymous notification token (FCM Token) and your location coordinates with our backend. You can disable any alerts at any time in Settings.</p>
+      </section>
+
+      <!-- S8 -->
+      <section>
+        <h2><span class="num">8.</span> Content Guidelines</h2>
+        <p>When contributing photos or providing feedback, you must ensure:</p>
+        <ul>
+          <li>Photos are of <strong>actual celestial objects</strong> (not screenshots, AI-generated images, or unrelated content)</li>
+          <li>Photos are clear, properly focused, and meet our quality standards</li>
+          <li>Photos do not contain offensive, harmful, or inappropriate content</li>
+          <li>Photos do not infringe on anyone else's copyright or intellectual property</li>
+          <li>Feedback submissions are constructive and do not contain spam, harassment, or malicious content</li>
+          <li>Violations result in a <strong>photo upload ban</strong> — you can still use the app normally. A <strong>7-day ban</strong> is issued automatically if you submit 10 photos and all are rejected. A <strong>30-day ban</strong> is issued for the first photo that is AI-generated, a screenshot, or unrelated to astrophotography — this ban doubles for each repeat offense.</li>
+        </ul>
+      </section>
+
+      <!-- S9 -->
+      <section>
+        <h2><span class="num">9.</span> Privacy &amp; Data Security</h2>
+        <p>We take your privacy seriously:</p>
+        <ul>
+          <li>Your data will <strong>never be sold to third parties</strong></li>
+          <li>We only use your data to provide and improve the App's features</li>
+          <li>Passwords are securely hashed using industry-standard encryption (bcrypt)</li>
+          <li>Email communications are limited to: account verification, password resets, contribution status updates, and Pro subscription confirmations</li>
+          <li>Your active and saved location coordinates are synced to our servers strictly to provide background weather and astronomical calculations for notifications. We do not track your real-time movements or share this data with advertisers.</li>
+        </ul>
+        <p style="margin-top:10px;"><strong>GDPR Rights (for EU users):</strong> You have the right to access, correct, or delete your personal data at any time. You can export your data or request permanent deletion through Settings → Profile → Delete Account.</p>
+      </section>
+
+      <!-- S10 -->
+      <section>
+        <h2><span class="num">10.</span> Limitation of Liability</h2>
+        <p>Cosmic Atlas is provided on an "AS IS" and "AS AVAILABLE" basis, without warranties of any kind, express or implied. We are not responsible for:</p>
+        <ul>
+          <li>Inaccuracies in astronomical data, visibility predictions, weather forecasts, or Bortle scale estimates (light pollution is estimated from city locations and population data)</li>
+          <li>Future updates or refinements to the original Cosmic Explorer (CE) catalog, which may occasionally adjust astronomical data or visibility parameters based on new scientific observations</li>
+          <li>Missed observations due to incorrect alerts or notification failures</li>
+          <li>Loss of data due to device issues, network problems, or server downtime</li>
+          <li>Damage to equipment or personal injury resulting from use of the App's recommendations</li>
+          <li>Third-party service failures (Google Sign-In, Google Play payments, weather API, etc.)</li>
+          <li>Minor inaccuracies in community-provided translations across different supported languages</li>
+        </ul>
+        <p style="margin-top:10px;">Always verify observing conditions independently and use your own judgment when planning observations. The App is a tool to assist planning, not a guarantee of perfect conditions.</p>
+      </section>
+
+      <!-- S11 -->
+      <section>
+        <h2><span class="num">11.</span> Account Termination &amp; Data Deletion</h2>
+        <p>You may delete your account at any time through Settings → Profile → Delete Account. Upon deletion:</p>
+        <ul>
+          <li>Your personal data (password, display name, profile picture, phone number, settings) will be <strong>permanently cleared</strong></li>
+          <li>A cryptographically hashed version of your email may be temporarily retained securely in our system solely to prevent immediate re-registration abuse</li>
+          <li>Your <strong>7-day free trial cannot be reactivated</strong> after account deletion — the trial status is tied to your email address</li>
+          <li>Your contributed photos will <strong>remain in the App's database</strong> to preserve the community gallery. However, they will be anonymized and disconnected from your personal data. If you re-register, past contributions cannot be linked back to your new account.</li>
+          <li>Any <strong>previous suspensions</strong> linked to your account are also retained and will apply if you re-register with the same email</li>
+          <li>Active Pro subscriptions must be <strong>canceled separately through Google Play</strong> (deleting your account does not automatically cancel billing)</li>
+        </ul>
+
+        <div class="box box-red" style="margin-top:12px;">
+          <p class="box-title" style="color:var(--red)">🔴 Photo Upload Restriction Policy</p>
+          <p>We reserve the right to temporarily restrict photo upload access for accounts that violate these Terms. During an active restriction, you can continue to use all other features of the App normally. You will be notified of the reason and duration via email.</p>
+          <ul style="margin-top:8px;">
+            <li><strong>Low quality or non-compliant photos</strong> (repeated submissions that fail quality review): <strong style="color:#fca5a5">7-day upload restriction</strong>, fixed duration regardless of repeat offenses</li>
+            <li><strong>Inappropriate or non-astrophotographic content</strong> (screenshots, AI-generated, or unrelated photos): <strong style="color:#fca5a5">30-day upload restriction</strong> for the first offense, doubled automatically for each subsequent offense</li>
+          </ul>
+          <p style="margin-top:8px;font-size:12px;color:var(--text-dim)">If you believe your restriction was issued in error, you can reach us through the <strong style="color:var(--text)">Support Center → Account Issue</strong> at any time. No login required — simply provide the email address associated with your account.</p>
+        </div>
+      </section>
+
+      <!-- S12 -->
+      <section>
+        <h2><span class="num">12.</span> Changes to These Terms</h2>
+        <p>We may update these Terms and Conditions from time to time to reflect new features, legal requirements, or service improvements. We will notify you of significant changes via email or in-app notification. Continued use of the App after changes are posted constitutes your acceptance of the updated Terms.</p>
+      </section>
+
+      <!-- S13 -->
+      <section>
+        <h2><span class="num">13.</span> Contact, Bug Reports &amp; Feedback</h2>
+        <p>If you have questions about these Terms, need technical support, or want to report bugs and suggest features, please contact us through the <strong>Support Center</strong> section located in Settings (or Profile for Guests). You can also reach us directly via email at <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a>.</p>
+
+        <div class="box box-green" style="margin-top:12px;">
+          <p class="box-title">🎁 Bug Hunter Reward Program</p>
+          <p>Users who consistently submit highly useful bug reports, accurate data corrections, or valuable feature suggestions may be rewarded with a <strong>Free Pro Subscription</strong>. These rewards are granted entirely at the discretion of the admin team.</p>
+        </div>
+
+        <ul style="margin-top:12px;">
+          <li><strong>Requirement for Replies &amp; Rewards:</strong> To be eligible for the Pro reward or to receive a response from our team, you <strong>must be logged into your account</strong> when submitting the form. This allows us to securely capture your registered email address and contact you.</li>
+          <li><strong>Account Issues:</strong> For any account-related problems (e.g., login issues, missing Pro status), please ensure your message includes the <strong>email address associated with your Cosmic Atlas account</strong>, as well as a valid contact email where we can reach you.</li>
+        </ul>
+
+        <p style="margin-top:12px;font-size:12px;color:var(--text-dim)">We aim to review and respond to inquiries within 7 business days.</p>
+      </section>
+
+      <!-- S14 -->
+      <section style="border-top:1px solid var(--border); padding-top:28px; margin-top:0;">
+        <h2><span class="num">14.</span> Governing Law &amp; Jurisdiction</h2>
+        <p>These Terms and Conditions shall be governed by and construed in accordance with the laws of Romania. Any disputes arising out of or relating to these Terms or the App shall be subject to the exclusive jurisdiction of the competent courts in Romania.</p>
+      </section>
+
+      <!-- S15 -->
+      <section style="border-top:1px solid var(--border); padding-top:28px; margin-top:0; border-bottom:none;">
+        <h2><span class="num">15.</span> Consumer Protection (ANPC &amp; ODR)</h2>
+        <p>If you are a consumer residing in the European Union, you have specific legal rights regarding dispute resolution.</p>
+
+        <div class="box box-muted" style="margin-top:12px;">
+          <p style="font-size:12px;color:var(--text-dim);margin-bottom:4px;">European Online Dispute Resolution (ODR) platform:</p>
+          <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener noreferrer">
+            ec.europa.eu/consumers/odr <span class="ext-icon">↗</span>
+          </a>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p style="font-size:12px;color:var(--text-dim);margin-bottom:4px;">For users in Romania — National Authority for Consumer Protection (ANPC):</p>
+          <a href="https://anpc.ro/" target="_blank" rel="noopener noreferrer" class="link-green">
+            www.anpc.ro <span class="ext-icon">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="doc-footer">
+        <p>© 2026 Cosmic Explorer. All rights reserved.</p>
         <p>Android is a trademark of Google LLC. This app is not affiliated with or endorsed by Google.</p>
+      </div>
     </div>
+  </div>
 
+  <!-- ═══════════════════════════════════════════════════════
+       TAB 2 — PRIVACY POLICY
+  ════════════════════════════════════════════════════════ -->
+  <div id="tab-privacy" class="tab-panel">
+    <div class="doc-card">
+
+      <section>
+        <h2><span class="num" style="color:var(--violet)">§</span> Introduction</h2>
+        <p>This Privacy Policy explains how <strong>Cosmic Atlas</strong>, developed and operated by <strong>Făgăteanu Iustin-Gabriel</strong> (an independent developer based in Romania), collects, uses, stores, and protects your personal data when you use the App.</p>
+        <p>By using Cosmic Atlas, you agree to the practices described in this Privacy Policy. If you have questions, contact us at <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a>.</p>
+        <p style="font-size:12px;color:var(--text-dim);">Last updated: February 22, 2026</p>
+      </section>
+
+      <section>
+        <h2><span class="num">1.</span> What Data We Collect</h2>
+
+        <div class="box box-muted" style="margin-top:8px;">
+          <p class="sub-title">Account Data</p>
+          <ul>
+            <li>Email address (required for registration)</li>
+            <li>Display name and unique username</li>
+            <li>Optional: phone number, profile picture</li>
+            <li>Authentication method (email/password or Google Sign-In)</li>
+            <li>Pro subscription status</li>
+          </ul>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">App Usage Data</p>
+          <ul>
+            <li>App language and list sorting preferences</li>
+            <li>Notification toggle states (which alerts are on/off)</li>
+            <li>Saved locations and equipment profiles (Pro)</li>
+            <li>Favorite and photographed objects (Pro)</li>
+            <li>Observation plans (stored locally on your device)</li>
+          </ul>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Location Data</p>
+          <ul>
+            <li>Location coordinates you manually save in the App (for astronomical and weather calculations)</li>
+            <li>Your <em>active</em> location coordinates, synced to our servers solely to enable background cloud notifications (Smart Observing Assistant, Perfect Night, ISS flyover alerts)</li>
+            <li>We do <strong>not</strong> track your real-time GPS movements or location history</li>
+          </ul>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Technical Data</p>
+          <ul>
+            <li>Firebase Cloud Messaging (FCM) token — an anonymous device identifier used exclusively to deliver push notifications to your device</li>
+            <li>IP address (temporarily exposed when loading map tiles from CARTO; not logged by us)</li>
+          </ul>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Photo Contributions</p>
+          <ul>
+            <li>Astrophotography images you voluntarily upload to the community gallery</li>
+            <li>Approval/rejection status of your submissions</li>
+          </ul>
+        </div>
+
+        <p style="margin-top:12px;"><strong>We do NOT collect:</strong> browsing history, advertising identifiers, biometric data, precise real-time GPS tracking, data from other apps on your device, or any information beyond what is listed above.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">2.</span> Why We Collect This Data (Legal Basis)</h2>
+
+        <div class="box box-muted" style="margin-top:8px;">
+          <p class="sub-title">Performance of a Contract (Art. 6(1)(b) GDPR)</p>
+          <p>Your account data, subscription status, and settings are processed to provide the App's core features — account management, Pro subscriptions, and personalized astronomical data.</p>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Legitimate Interest (Art. 6(1)(f) GDPR)</p>
+          <p>Location coordinates and FCM tokens are processed to deliver cloud-based push notifications (Smart Observing Assistant, Perfect Night, ISS flyovers) — a core Pro feature you explicitly enable. Ban history is retained to prevent abuse of the platform.</p>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Consent (Art. 6(1)(a) GDPR)</p>
+          <p>Photo contributions and optional social media recognition (username + photos featured on @cosmic__explorer / @cosmic_._explorer) are based on your explicit consent given during the upload process. You may opt out of social media recognition at any time during upload.</p>
+        </div>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <p class="sub-title">Legal Obligation (Art. 6(1)(c) GDPR)</p>
+          <p>A hashed version of your email may be temporarily retained after account deletion solely to comply with re-registration abuse prevention obligations.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="num">3.</span> Third-Party Services &amp; Data Processors</h2>
+        <p>We use the following trusted third-party services. Each has its own privacy policy and acts as a data processor under our instructions:</p>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <ul>
+            <li><strong>Google Cloud Platform</strong> — Hosts our backend servers and database (EU region). <a href="https://cloud.google.com/privacy" target="_blank" rel="noopener">Privacy Policy ↗</a></li>
+            <li><strong>Firebase (Google)</strong> — Cloud Messaging (FCM) for push notifications. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Privacy Policy ↗</a></li>
+            <li><strong>Google Sign-In &amp; Google Play</strong> — Optional authentication and subscription billing. We do not receive or store card details. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Privacy Policy ↗</a></li>
+            <li><strong>Open-Meteo API</strong> — Receives your location coordinates in real-time to return weather forecasts. Data is not permanently stored by them. <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener">Terms ↗</a></li>
+            <li><strong>Formspree</strong> — Processes Support Center messages and forwards them to our email. <a href="https://formspree.io/legal/privacy-policy" target="_blank" rel="noopener">Privacy Policy ↗</a></li>
+            <li><strong>CARTO</strong> — Provides interactive map tiles for location selection. Your IP is temporarily exposed during map loading; CARTO does not link this to your identity. <a href="https://carto.com/privacy/" target="_blank" rel="noopener">Privacy Policy ↗</a></li>
+          </ul>
+        </div>
+
+        <p style="margin-top:12px;">We have Data Processing Agreements (DPA) with all applicable third-party processors. <strong>We never sell your data to any third party.</strong></p>
+      </section>
+
+      <section>
+        <h2><span class="num">4.</span> Data Retention</h2>
+        <ul>
+          <li><strong>Active accounts:</strong> Data is retained as long as your account is active and as needed to provide the service</li>
+          <li><strong>After account deletion:</strong> Personal data (name, email, profile picture, settings) is permanently cleared immediately. A hashed email may be retained temporarily (&lt; 90 days) solely to prevent re-registration abuse.</li>
+          <li><strong>Contributed photos:</strong> Anonymized and retained in the community gallery indefinitely to preserve platform integrity</li>
+          <li><strong>FCM tokens:</strong> Deleted automatically when you uninstall the app or disable all notifications</li>
+          <li><strong>Location coordinates (cloud notifications):</strong> Updated in real-time and overwritten; no historical location log is maintained</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">5.</span> Your GDPR Rights (EU Users)</h2>
+        <p>As a user in the EU/EEA, you have the following rights under the General Data Protection Regulation (GDPR):</p>
+
+        <div class="box box-muted" style="margin-top:10px;">
+          <ul>
+            <li><strong>Right of Access (Art. 15):</strong> Request a copy of the personal data we hold about you</li>
+            <li><strong>Right to Rectification (Art. 16):</strong> Correct inaccurate or incomplete data — available directly in the App via Settings → Profile</li>
+            <li><strong>Right to Erasure (Art. 17):</strong> Request permanent deletion of your account and personal data — available in Settings → Profile → Delete Account</li>
+            <li><strong>Right to Data Portability (Art. 20):</strong> Request your data in a structured, machine-readable format</li>
+            <li><strong>Right to Object (Art. 21):</strong> Object to processing based on legitimate interests</li>
+            <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for social media recognition at any time during photo upload, or contact us to remove past posts</li>
+            <li><strong>Right to Lodge a Complaint:</strong> You may file a complaint with the Romanian supervisory authority: <a href="https://www.dataprotection.ro" target="_blank" rel="noopener">ANSPDCP ↗</a></li>
+          </ul>
+        </div>
+
+        <p style="margin-top:12px;">To exercise any of these rights, contact us at <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a>. We will respond within 30 days.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">6.</span> Data Security</h2>
+        <ul>
+          <li>All data in transit is encrypted via <strong>HTTPS/TLS</strong></li>
+          <li>Passwords are hashed using <strong>bcrypt</strong> — we never store plain-text passwords</li>
+          <li>Our backend is hosted on <strong>Google Cloud Platform</strong> (EU region) with industry-standard access controls</li>
+          <li>FCM tokens are anonymous — they cannot be used to identify you outside of delivering notifications</li>
+          <li>In the event of a data breach affecting your personal data, we will notify the competent authority (ANSPDCP) within <strong>72 hours</strong> and inform affected users without undue delay, as required by GDPR Art. 33–34</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num">7.</span> Children's Privacy</h2>
+        <p>Cosmic Atlas is not intended for children under the age of 16. We do not knowingly collect personal data from users under 16. If you believe a child under 16 has provided us with personal data, please contact us immediately at <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a> and we will delete that information promptly.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">8.</span> International Data Transfers</h2>
+        <p>Your data is stored on Google Cloud Platform servers located in the <strong>European Union</strong>. Third-party services (Open-Meteo, Formspree, CARTO) may process data outside the EU; where this occurs, appropriate safeguards are in place (Standard Contractual Clauses or adequacy decisions under GDPR Chapter V).</p>
+      </section>
+
+      <section>
+        <h2><span class="num">9.</span> Cookies &amp; Tracking</h2>
+        <p>Cosmic Atlas is a <strong>native Android application</strong> and does not use browser cookies or traditional web tracking technologies. We do not use advertising identifiers, cross-app tracking, or behavioral analytics.</p>
+        <p>This website (the legal documentation page) does not set cookies and does not use any analytics or tracking scripts.</p>
+      </section>
+
+      <section>
+        <h2><span class="num">10.</span> Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy to reflect changes in the App's features, data practices, or legal requirements. When we make significant changes, we will notify you via email or in-app notification. The "Last updated" date at the top of this document will always reflect the most recent revision.</p>
+        <p>Continued use of the App after changes are posted constitutes your acceptance of the updated Privacy Policy.</p>
+      </section>
+
+      <section style="border-bottom:none;">
+        <h2><span class="num">11.</span> Contact &amp; Data Controller</h2>
+        <div class="box box-muted">
+          <p class="sub-title">Data Controller</p>
+          <p><strong>Făgăteanu Iustin-Gabriel</strong><br/>
+          Independent Developer — Romania<br/>
+          Email: <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a><br/>
+          Supervisory Authority: <a href="https://www.dataprotection.ro" target="_blank" rel="noopener">ANSPDCP (Romania) ↗</a></p>
+        </div>
+        <p style="margin-top:12px;">For any privacy-related requests or questions, please contact us at the email above. We will respond within <strong>30 days</strong> of receiving your request.</p>
+      </section>
+
+      <div class="doc-footer">
+        <p>© 2026 Cosmic Explorer. All rights reserved.</p>
+        <p>Android is a trademark of Google LLC. This app is not affiliated with or endorsed by Google.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="site-footer">
+    <p>Cosmic Atlas · <a href="mailto:support@cosmic-atlas.app">support@cosmic-atlas.app</a></p>
+    <span class="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ back to top</span>
+  </div>
+
+</div>
+
+<script>
+  function switchTab(name, btn) {
+    document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById('tab-' + name).classList.add('active');
+    btn.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
 </body>
 </html>
