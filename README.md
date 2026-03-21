@@ -1,1 +1,1 @@
-# cosmic-atlas-privacy-terms
+# cosmic-atlas-legal
